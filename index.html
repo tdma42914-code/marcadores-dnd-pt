@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marcadores D&D em Português</title>
+  </head>
+  <body>
+    <main id="app">
+      <header>
+        <div>
+          <p class="eyebrow">OWLBEAR RODEO · D&D 5e</p>
+          <h1>Marcadores</h1>
+          <p class="sub">Condições rápidas para seus tokens.</p>
+        </div>
+        <span class="brand">D&D</span>
+      </header>
+      <section class="selection">
+        <strong id="selection-count">Verificando seleção…</strong>
+        <span id="selection-help">Selecione um ou mais tokens na cena.</span>
+      </section>
+      <section>
+        <div class="section-title"><h2>Condições</h2><span>Toque para ativar/desativar</span></div>
+        <div id="conditions" class="grid"></div>
+      </section>
+      <section class="special">
+        <div class="section-title"><h2>Recursos</h2><span>Podem coexistir</span></div>
+        <div id="resources" class="grid"></div>
+      </section>
+      <section class="exhaustion">
+        <div class="section-title"><h2>Exaustão</h2><span>Escolha o nível</span></div>
+        <div id="levels" class="levels"></div>
+        <p class="hint">Escolher 0 remove a exaustão. Os níveis 1 a 6 são exibidos no marcador do token.</p>
+      </section>
+      <footer id="status">Pronto para usar.</footer>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
