@@ -1,0 +1,14 @@
+{
+  "name": "Marcadores D&D em Português",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "description": "Condições, exaustão e inspirações visuais em português para D&D 5e.",
+  "icon": "/icon.svg",
+  "action": {
+    "title": "Marcadores D&D",
+    "icon": "/icon.svg",
+    "popover": "/",
+    "height": 690,
+    "width": 390
+  }
+}
